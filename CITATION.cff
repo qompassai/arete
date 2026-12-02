@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Arete"
+abstract: "A library of fixes for Salesforce and Salesforce Field Service, prepared for submission through the TRIS (Technology Request Information Sheet) process."
+authors:
+  - name: "Qompass AI"
+version: 0.1.0
+date-released: 2026-12-01
+repository-code: "https://github.com/qompassai/arete"
+license: Apache-2.0
